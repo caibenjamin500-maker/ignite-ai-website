@@ -53,7 +53,6 @@ const structuredData = {
   })),
   knowsAbout: [
     "AI receptionist",
-    "missed call text back",
     "lead qualification",
     "appointment booking automation",
     "after-hours call answering",
@@ -63,11 +62,11 @@ const structuredData = {
 const SYSTEMS = [
   {
     name: "AI reception",
-    body: "Calls, texts, and website chats get answered in your company's voice — including the ones that come in at 9pm on a Sunday. Missed calls get a text back automatically, and every conversation is written down.",
+    body: "Calls get answered in your company's voice — including the ones that come in at 9pm on a Sunday. Calls get a confirmation email sent if appropriate, and every conversation is written down.",
     points: [
-      "Missed-call text-back",
-      "Website chat",
       "After-hours coverage",
+      "Automatic booking",
+      "Automatic recording"
     ],
   },
   {
@@ -96,8 +95,8 @@ const PROBLEMS = [
     body: "When the crew is on a job, the phone rings out. Most people who reach a voicemail greeting don't leave a message — they call the next name on their list.",
   },
   {
-    head: "Web forms sit overnight",
-    body: "An inquiry that arrives at 9pm gets read at 9am, if someone remembers to check. By then whoever replied first has usually already booked the job.",
+    head: "People call at midnight",
+    body: "Someone cant sleep because something is broken, they call, and everyone is alseep. When they don't get an answer, they call your competitor.",
   },
   {
     head: "Follow-up runs on memory",
