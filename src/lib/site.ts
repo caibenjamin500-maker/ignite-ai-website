@@ -22,7 +22,7 @@ export const site = {
    * whatever Vercel actually serves.
    */
   url: "https://www.igniteaiagents.com",
-  email: "caibenjamin500@gmail.com",
+  email: "cai@igniteaiagents.com",
   /**
    * The number that answers. `phone` is what people read; `phoneHref` is what
    * a tel: link dials. Keep both in step with the number on the Google
