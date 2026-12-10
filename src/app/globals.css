@@ -13,15 +13,15 @@
    ============================================================ */
 
 :root {
-  --bg: #0d0e10;
-  --surface: #15171a;
+  --bg: #000000;
+  --surface: #101010;
 
   --line: #24272c; /* decorative hairlines and dividers */
   --line-strong: #646a74; /* borders that define an interactive control */
 
-  --fg: #f4f5f7;
-  --fg-2: #b4b9c1;
-  --fg-3: #8b9099;
+  --fg: #ffffff;
+  --fg-2: #e0e0e0;
+  --fg-3: #b5b5b5;
 
   --accent: #cc0044; /* button fill only — white text on it is 5.75:1 */
   --accent-hover: #b3003a;
@@ -38,7 +38,7 @@
 
 @media (min-width: 768px) {
   :root {
-    --section-y: 6.5rem;
+    --section-y: 4.5rem;
   }
 }
 
@@ -56,7 +56,7 @@ body {
   background-color: var(--bg);
   color: var(--fg);
   font-family: var(--font-inter), system-ui, -apple-system, "Segoe UI", sans-serif;
-  font-size: 1rem;
+  font-size: 1.125rem;
   line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -113,27 +113,27 @@ body {
   }
 
   .h1 {
-    font-size: 2.125rem;
+    font-size: clamp(2.5rem, 5vw, 3.75rem);
     font-weight: 600;
     line-height: 1.15;
     letter-spacing: -0.02em;
   }
 
   .h2 {
-    font-size: 1.625rem;
+    font-size: clamp(1.85rem, 3vw, 2.5rem);
     font-weight: 600;
     line-height: 1.25;
     letter-spacing: -0.015em;
   }
 
   .h3 {
-    font-size: 1.0625rem;
+    font-size: 1.25rem;
     font-weight: 600;
     line-height: 1.4;
   }
 
   .lede {
-    font-size: 1.0625rem;
+    font-size: 1.25rem;
     line-height: 1.6;
     color: var(--fg-2);
   }
