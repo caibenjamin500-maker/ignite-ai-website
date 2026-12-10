@@ -121,7 +121,7 @@ export default function AuditForm() {
       if (!res.ok) {
         throw new Error(
           data.error ||
-            "We couldn't send that just now. Please try again, or email caibenjamin500@gmail.com."
+            "We couldn't send that just now. Please try again, or email cai@igniteaiagents.com."
         );
       }
 
@@ -131,7 +131,7 @@ export default function AuditForm() {
       setFormError(
         err instanceof Error
           ? err.message
-          : "We couldn't send that just now. Please try again, or email caibenjamin500@gmail.com."
+          : "We couldn't send that just now. Please try again, or email cai@igniteaiagents.com."
       );
       // Move focus to the message so it is announced and reachable by keyboard.
       window.setTimeout(() => errorRef.current?.focus(), 0);
@@ -148,8 +148,8 @@ export default function AuditForm() {
         </p>
         <p className="prose-measure mt-3 text-[15px] text-[var(--fg-3)]">
           If it&apos;s urgent, email{" "}
-          <a href="mailto:caibenjamin500@gmail.com" className="link">
-            caibenjamin500@gmail.com
+          <a href="mailto:cai@igniteaiagents.com" className="link">
+            cai@igniteaiagents.com
           </a>
           .
         </p>
