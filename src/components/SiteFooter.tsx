@@ -59,12 +59,12 @@ export default function SiteFooter() {
                   </a>
                 </li>
                 <li>
-                  <a href="/#process" className="link link-block">
+                  <a href="/#systems" className="link link-block">
                     How it works
                   </a>
                 </li>
                 <li>
-                  <a href="/#audit" className="link link-block">
+                  <a href="/front-office-audit" className="link link-block">
                     Free audit
                   </a>
                 </li>

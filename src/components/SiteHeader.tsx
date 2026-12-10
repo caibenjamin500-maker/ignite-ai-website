@@ -4,13 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { site } from "@/lib/site";
 
-const NAV_LINKS = [
-  { href: "/demo", label: "Free demo" },
-  { href: "/#problem", label: "The problem" },
-  { href: "/#systems", label: "What we build" },
-  { href: "/#process", label: "How it works" },
-  { href: "/#about", label: "About" },
-];
+const NAV_LINKS = [{ href: "/", label: "Home" }, { href: "/#systems", label: "Our service" }];
 
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -94,8 +88,8 @@ export default function SiteHeader() {
           >
             {site.phone}
           </a>
-          <a href="/#audit" className="btn btn-primary">
-            Get a free audit
+          <a href="/front-office-audit" className="btn btn-primary">
+            Meet your new front office
           </a>
         </div>
 
@@ -155,11 +149,11 @@ export default function SiteHeader() {
               ))}
             </ul>
             <a
-              href="/#audit"
+              href="/front-office-audit"
               onClick={() => setOpen(false)}
               className="btn btn-primary mt-4 w-full"
             >
-              Get a free audit
+              Meet your new front office
             </a>
             <a
               href={site.phoneHref}

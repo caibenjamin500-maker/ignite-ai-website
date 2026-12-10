@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import "./globals.css";
 
-import SiteHeader from "@/components/SiteHeader";
-import SiteFooter from "@/components/SiteFooter";
+import { Header, Footer } from "@/components/SiteChrome";
 import { site } from "@/lib/site";
 
 /**
@@ -26,14 +25,14 @@ const inter = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Ignite AI — managed AI front office for service businesses",
+    default: "Ignite AI — managed front office for service businesses",
     template: "%s — Ignite AI",
   },
   description:
-    "Ignite AI builds and runs AI reception, lead qualification, and booking for service businesses in Greenville, South Carolina, so every call, chat, and after-hours inquiry gets answered.",
+    "Managed customer communication for roofing and HVAC businesses. Calls, emails, scheduling and follow-ups, built around your business.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Ignite AI — managed AI front office for service businesses",
+    title: "Ignite AI — managed front office for service businesses",
     description:
       "Answering, qualifying, and booking your inbound leads around the clock. Built and managed in Greenville, South Carolina.",
     url: site.url,
@@ -43,11 +42,11 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Ignite AI — managed AI front office",
+    title: "Ignite AI — managed front office",
     description:
-      "AI reception, lead qualification, and booking, built and managed for growing service businesses.",
+      "Customer communication, built and managed for growing service businesses.",
   },
-  robots: { index: true, follow: true },
+  robots: process.env.VERCEL_ENV === "preview" ? { index: false, follow: false } : { index: true, follow: true },
 };
 
 export default function RootLayout({
@@ -59,11 +58,11 @@ export default function RootLayout({
         <a href="#main" className="skip-link">
           Skip to main content
         </a>
-        <SiteHeader />
+        <Header />
         <main id="main" tabIndex={-1}>
           {children}
         </main>
-        <SiteFooter />
+        <Footer />
       </body>
     </html>
   );
