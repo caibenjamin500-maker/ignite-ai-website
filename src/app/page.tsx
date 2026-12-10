@@ -59,7 +59,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       <section className={styles.intro} aria-label="Ignite AI">
         <div className={styles.identity}>
-          <Image src="/ignite-logo.jpg" alt="" width={132} height={132} priority className={styles.logo} />
+          <Image src="/ignite-flame.webp" alt="" width={133} height={180} priority className={styles.logo} />
           <p className={styles.wordmark}>Ignite <span>AI</span></p>
         </div>
         <a className={styles.scroll} href="#problem" aria-label="Scroll to discover Ignite AI">
