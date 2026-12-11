@@ -4,10 +4,11 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 
 const NAV_LINKS = [
-  { href: "/vsl", label: "Watch overview" },
+  { href: "/", label: "Home" },
+  { href: "/vsl", label: "Overview" },
+  { href: "/calculator", label: "Free calculator" },
   { href: "/#industries", label: "Who we help" },
-  { href: "/#systems", label: "What we handle" },
-  { href: "/#process", label: "How it works" },
+  { href: "/#systems", label: "Services" },
 ];
 
 export default function SiteHeader() {
@@ -67,7 +68,7 @@ export default function SiteHeader() {
         </a>
 
         <nav aria-label="Main" className="hidden lg:block">
-          <ul className="flex items-center gap-7 text-[15px]">
+          <ul className="flex items-center gap-5 text-[15px]">
             {NAV_LINKS.map((link) => (
               <li key={link.href}>
                 <a
