@@ -2,14 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
-import { site } from "@/lib/site";
 
 const NAV_LINKS = [
-  { href: "/demo", label: "Free demo" },
-  { href: "/#problem", label: "The problem" },
-  { href: "/#systems", label: "What we build" },
+  { href: "/vsl", label: "Watch overview" },
+  { href: "/#industries", label: "Who we help" },
+  { href: "/#systems", label: "What we handle" },
   { href: "/#process", label: "How it works" },
-  { href: "/#about", label: "About" },
 ];
 
 export default function SiteHeader() {
@@ -52,23 +50,23 @@ export default function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-[var(--line)] bg-[var(--bg)]">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-5 md:px-8">
+      <div className="mx-auto flex h-20 max-w-6xl items-center justify-between gap-6 px-5 md:px-8">
         <a
           href="/"
-          className="flex shrink-0 items-center gap-2.5 text-[15px] font-semibold tracking-tight"
+          className="flex shrink-0 items-center gap-2.5 text-[23px] font-bold tracking-tight"
         >
           <Image
-            src="/ignite-logo.jpg"
+            src="/ignite-flame.svg"
             alt=""
-            width={28}
-            height={28}
-            className="rounded-sm"
+            width={37}
+            height={50}
+            className="h-[50px] w-[37px] object-contain" unoptimized
             priority
           />
           <span>Ignite AI</span>
         </a>
 
-        <nav aria-label="Main" className="hidden md:block">
+        <nav aria-label="Main" className="hidden lg:block">
           <ul className="flex items-center gap-7 text-[15px]">
             {NAV_LINKS.map((link) => (
               <li key={link.href}>
@@ -85,26 +83,14 @@ export default function SiteHeader() {
           </ul>
         </nav>
 
-        <div className="hidden items-center gap-5 md:flex">
-          <a
-            href={site.phoneHref}
-            /* py-2 matches the nav links, so the tap target clears 24px
-               rather than being just the height of the text */
-            className="inline-block py-2 text-[15px] text-[var(--fg-2)] transition-colors hover:text-[var(--fg)]"
-          >
-            {site.phone}
-          </a>
+        <div className="hidden items-center gap-5 lg:flex">
+          
           <a href="/#audit" className="btn btn-primary">
             Get a free audit
           </a>
         </div>
 
-        <a
-          href={site.phoneHref}
-          className="ml-auto mr-1 inline-flex h-11 items-center px-2 text-[15px] font-medium text-[var(--fg)] md:hidden"
-        >
-          Call
-        </a>
+        
 
         <button
           ref={toggleRef}
@@ -112,7 +98,7 @@ export default function SiteHeader() {
           onClick={() => setOpen((v) => !v)}
           aria-expanded={open}
           aria-controls="mobile-nav"
-          className="-mr-2 inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius)] text-[var(--fg)] md:hidden"
+          className="-mr-2 inline-flex h-11 w-11 items-center justify-center rounded-[var(--radius)] text-[var(--fg)] lg:hidden"
         >
           <span className="sr-only">{open ? "Close menu" : "Open menu"}</span>
           <svg
@@ -138,7 +124,7 @@ export default function SiteHeader() {
         <div
           id="mobile-nav"
           ref={panelRef}
-          className="border-t border-[var(--line)] bg-[var(--bg)] md:hidden"
+          className="border-t border-[var(--line)] bg-[var(--bg)] lg:hidden"
         >
           <nav aria-label="Main" className="mx-auto max-w-6xl px-5 py-3">
             <ul className="flex flex-col">
@@ -161,13 +147,7 @@ export default function SiteHeader() {
             >
               Get a free audit
             </a>
-            <a
-              href={site.phoneHref}
-              onClick={() => setOpen(false)}
-              className="btn btn-secondary mt-3 w-full"
-            >
-              Call {site.phone}
-            </a>
+            
           </nav>
         </div>
       )}
