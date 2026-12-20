@@ -18,7 +18,10 @@ export default function SiteFooter() {
           </div>
           <nav aria-label="Footer">
             <ul className="space-y-2.5 text-[14px]">
-              <li><a href="/" className="link link-block">Project status</a></li>
+              <li><a href="/" className="link link-block">Home</a></li>
+              <li><a href="/#systems" className="link link-block">Front-office concepts</a></li>
+              <li><a href="/ai-receptionist-hvac" className="link link-block">HVAC</a></li>
+              <li><a href="/#contact" className="link link-block">Contact</a></li>
               <li><a href="/privacy" className="link link-block">Privacy Notice</a></li>
               <li><a href="/terms" className="link link-block">Website Terms of Use</a></li>
             </ul>
