@@ -26,14 +26,14 @@ const inter = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Ignite AI — Project status",
+    default: "Ignite AI — Front-office technology",
     template: "%s — Ignite AI",
   },
-  description: "Ignite AI project information and current service availability.",
+  description: "Ignite AI explores responsible front-office technology and routine administration for service businesses.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Ignite AI — Project status",
-    description: "Project information and current availability.",
+    title: "Ignite AI — Front-office technology",
+    description: "Information about responsible front-office technology and everyday administrative challenges.",
     url: site.url,
     siteName: site.name,
     locale: "en_US",
@@ -41,8 +41,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Ignite AI — Project status",
-    description: "Project information and current availability.",
+    title: "Ignite AI — Front-office technology",
+    description: "Information about responsible front-office technology and everyday administrative challenges.",
   },
   robots: { index: true, follow: true },
 };
