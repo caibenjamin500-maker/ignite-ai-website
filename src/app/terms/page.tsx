@@ -10,13 +10,13 @@ export const metadata: Metadata = {
 
 export default function Terms() {
   return (
-    <LegalPage title="Website Terms of Use" summary="This website is informational only. It does not offer paid engagements or live telephone demonstrations.">
+    <LegalPage title="Website Terms of Use" summary="This website shares project information and provides a way to send general or privacy inquiries.">
       <h2>Website operator and purpose</h2>
       <p>
         {site.name} is {site.legalStructure}, based in {site.location}.
         The website provides general information about an independent project and its status.
         Nothing on the site creates a paid service agreement, booking, guarantee, or obligation
-        to provide a service. We are not currently accepting paid engagements or free audits.
+        to provide a service. Paid engagements and live telephone demonstrations are not currently available. Sending a general or privacy inquiry does not create a booking or authorize marketing.
       </p>
       <h2>Informational content</h2>
       <p>
