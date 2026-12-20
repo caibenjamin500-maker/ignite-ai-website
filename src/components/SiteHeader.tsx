@@ -1,9 +1,11 @@
 import Image from "next/image";
 
 const NAV_LINKS = [
-  { href: "/", label: "Home" },
+  { href: "/#problem", label: "The problem" },
+  { href: "/#systems", label: "Concepts" },
+  { href: "/#industries", label: "Industries" },
+  { href: "/#about", label: "About" },
   { href: "/#contact", label: "Contact" },
-  { href: "/privacy", label: "Privacy" },
 ];
 
 export default function SiteHeader() {
