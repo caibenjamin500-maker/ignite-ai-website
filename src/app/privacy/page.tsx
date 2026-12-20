@@ -18,8 +18,9 @@ export default function Privacy() {
       </p>
       <h2>Current website and correspondence</h2>
       <p>
-        The website contact form and live telephone demonstrations are currently unavailable.
-        If you email us directly, your message and contact information may be used to
+        The general and privacy inquiry form opens an email draft on your device and does not send
+        your form entries to the website or a lead database. You choose whether to send that email.
+        Live telephone demonstrations are currently unavailable. If you email us, your message and contact information may be used to
         respond to your inquiry, maintain necessary business records, and meet applicable
         legal obligations. Please do not send sensitive personal information or customer records.
       </p>
