@@ -26,16 +26,14 @@ const inter = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Ignite AI — managed AI front office for service businesses",
+    default: "Ignite AI — Front-office technology",
     template: "%s — Ignite AI",
   },
-  description:
-    "Ignite AI builds and runs AI reception, lead qualification, and booking for service businesses in Greenville, South Carolina, so every call, chat, and after-hours inquiry gets answered.",
+  description: "Ignite AI explores responsible front-office technology and routine administration for service businesses.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "Ignite AI — managed AI front office for service businesses",
-    description:
-      "Answering, qualifying, and booking your inbound leads around the clock. Built and managed in Greenville, South Carolina.",
+    title: "Ignite AI — Front-office technology",
+    description: "Information about responsible front-office technology and everyday administrative challenges.",
     url: site.url,
     siteName: site.name,
     locale: "en_US",
@@ -43,9 +41,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary",
-    title: "Ignite AI — managed AI front office",
-    description:
-      "AI reception, lead qualification, and booking, built and managed for growing service businesses.",
+    title: "Ignite AI — Front-office technology",
+    description: "Information about responsible front-office technology and everyday administrative challenges.",
   },
   robots: { index: true, follow: true },
 };
